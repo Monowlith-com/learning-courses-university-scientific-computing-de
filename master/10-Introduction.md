@@ -2,9 +2,9 @@
 document_id: university_scientific_computing_de:introduction
 series_id: university_scientific_computing_de:_index
 series_part: 1
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Einführung – Wissenschaftliches Rechnen
 author: Stephan Kühn
 document_type: Einführung
@@ -65,3 +65,7 @@ Zuverlässiges Rechnen ist ein iterativer Prozess: Frage präzisieren, Modell fo
 - [TUM – Contents of the Degree Program](https://www.cit.tum.de/en/cit/studium/studiengaenge/master-computational-science-engineering/contents/) · Module Overview und Exemplary Study Plan (ab WS 2021/22) · Zuletzt abgerufen: 2026-12-02
 - [Driscoll & Braun – Fundamentals of Numerical Computation](https://fncbook.com/) · Inhaltsübersicht, Numerik und Differentialgleichungen · Zuletzt abgerufen: 2026-12-02
 - [TUM – High performance computing for engineers](https://www.epc.ed.tum.de/en/lnm/teaching/high-performance-computing-for-engineers/) · Content: Performance-Modellierung und Parallelskalierung · Zuletzt abgerufen: 2026-12-02
+
+Die zwei anschließenden Wahlvertiefungen erweitern den Kernstoff; sie ersetzen weder betreute Hochschulpraxis noch ein vollständiges Mastercurriculum.
+
+[M11 – Fortgeschrittene numerische Solver und Wellen](30-M11-L01.md) · [M12 – Verteiltes und beschleunigtes Rechnen](30-M12-L01.md)

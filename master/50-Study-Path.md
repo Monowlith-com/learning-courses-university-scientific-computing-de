@@ -1,10 +1,10 @@
 ---
 document_id: university_scientific_computing_de:studienweg
 series_id: university_scientific_computing_de:_index
-series_part: 33
-document_version: 1.0.0
+series_part: 39
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Studienweg
 author: Stephan Kühn
 document_type: Begleitmaterial
@@ -48,3 +48,8 @@ Bearbeite [M10-L3](30-M10-L03.md): Leite das Wärmeleitungsmodell her, implement
 ## Weiterlernen {#S4}
 
 Vertiefungen: anspruchsvollere elliptische und hyperbolische Probleme, Multigrid, fortgeschrittene Optimierung, Hochleistungsrechnen auf verteilten Systemen und Unsicherheitsquantifizierung. [Kursübersicht](20-Overview.md) · [Quellenverzeichnis](60-Sources.md).
+
+Nach dem bisherigen Kernstoff und Abschlussprojekt folgen zwei freiwillige Vertiefungsmodule. Bearbeite die erste Lektion jedes Moduls als Einstieg; dokumentiere Modellannahmen und die Grenzen der synthetischen Beispiele.
+
+- [M11 – Fortgeschrittene numerische Solver und Wellen](30-M11-L01.md)
+- [M12 – Verteiltes und beschleunigtes Rechnen](30-M12-L01.md)

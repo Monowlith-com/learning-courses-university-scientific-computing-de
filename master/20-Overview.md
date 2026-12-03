@@ -2,9 +2,9 @@
 document_id: university_scientific_computing_de:_index
 series_id: university_scientific_computing_de:_index
 series_part: 2
-document_version: 1.0.0
+document_version: 1.0.1
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Kursübersicht – Universität · Wissenschaftliches Rechnen
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -33,7 +33,7 @@ Der Kurs richtet sich an Selbstlernende auf Hochschulniveau mit Kenntnissen in A
 
 ## Module und Lektionen {#S2}
 
-10 Module, 30 Lektionen, 4 Begleitseiten und 30 Lehrgrafiken je Sprache. Alle aufgeführten Lektionen sind ausgearbeitet.
+12 Module, 36 Lektionen, 4 Begleitseiten und 36 Lehrgrafiken je Sprache. Alle aufgeführten Lektionen sind ausgearbeitet.
 
 ### [M1 – Modellierung und numerische Zuverlässigkeit](30-M01-L01.md)
 
@@ -114,6 +114,22 @@ Laufzeitmodell, Parallelisierung und eigenständige Simulation.
 - [M10-L1 – Rechenaufwand und Speicherhierarchie](30-M10-L01.md)
 - [M10-L2 – Parallelisierung und Skalierung](30-M10-L02.md)
 - [M10-L3 – Abschlussprojekt: Wärmeleitung](30-M10-L03.md)
+
+### [M11 – Fortgeschrittene numerische Solver und Wellen](30-M11-L01.md)
+
+Wahlvertiefung.
+
+- [M11-L1 – Matrixfreie Operatoren](30-M11-L01.md)
+- [M11-L2 – Mehrgitterverfahren und Fehlerkorrektur](30-M11-L02.md)
+- [M11-L3 – Wellengleichung und numerische Dispersion](30-M11-L03.md)
+
+### [M12 – Verteiltes und beschleunigtes Rechnen](30-M12-L01.md)
+
+Wahlvertiefung.
+
+- [M12-L1 – Gebietszerlegung und Halo-Austausch](30-M12-L01.md)
+- [M12-L2 – Globale Reduktionen und reproduzierbare Ergebnisse](30-M12-L02.md)
+- [M12-L3 – GPU-Stencils und Speicherzugriffe](30-M12-L03.md)
 
 ## Lernweg und Vertiefung {#S3}
 
